@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Real Madruga Taboão da Serra</title>
+<meta name="claude:search" content="Site do time de várzea Real Madruga, de Taboão da Serra. Abre com a camisa da final em 3D, que gira e tem pontos clicáveis, e traz loja com carrinho que fecha no WhatsApp, títulos, torcida e sede. Visual azul royal com branco e amarelo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Site do Real Madruga, time de várzea de Taboão da Serra desde 2010. Camisa oficial, copo, boné e agasalho com pedido pelo WhatsApp.">
+<meta name="theme-color" content="#1226b8">
+<link rel="icon" href="img/escudo-p.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wdth,wght@0,75..100,400..800;1,75..100,700..800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="pula" href="#loja">Pular para a loja</a>
+<header class="topo">
+  <a class="marca" href="#inicio"><img src="img/escudo-p.png" alt="" width="40" height="57"><span>Real Madruga</span></a>
+  <nav aria-label="Principal"><a href="#loja">Loja</a><a href="#titulos">Títulos</a><a href="#torcida">Torcida</a><a href="#sede">Sede</a></nav>
+  <button class="abre-carrinho" id="abre-carrinho" type="button">Carrinho <b id="qtd">0</b></button>
+</header>
+
+<main>
+<section class="abertura" id="inicio">
+  <h1><span>Real</span> <span>Madruga</span></h1>
+  <div class="palco" id="palco">
+    <img class="reserva" src="img/camisa.webp" alt="Camisa azul da final da Super Copa Pioneer 2026" hidden>
+    <button class="ponto" data-ponto="estrela" type="button"><span>Estrela</span></button>
+    <button class="ponto" data-ponto="escudo" type="button"><span>Escudo</span></button>
+    <button class="ponto" data-ponto="patch" type="button"><span>Final 2026</span></button>
+    <button class="ponto" data-ponto="numero" type="button"><span>Camisa 10</span></button>
+  </div>
+  <div class="chamada">
+    <p class="grande">A camisa da final da Super Copa Pioneer 2026</p>
+    <p>Edição limitada, que não será produzida de novo. Gire a camisa e toque nos pontos para ver a história.</p>
+    <div class="acoes"><a class="botao" href="#loja">Comprar por R$ 159,99</a><button class="botao vazado" id="girar" type="button">Ver as costas</button></div>
+  </div>
+  <aside class="ficha" id="ficha" aria-live="polite" hidden>
+    <button class="fecha" id="fecha-ficha" type="button" aria-label="Fechar e voltar para a camisa inteira">×</button>
+    <h2 id="ficha-titulo" tabindex="-1"></h2><p id="ficha-texto"></p>
+    <a class="botao" href="#loja">Quero essa camisa</a>
+  </aside>
+</section>
+
+<section class="loja" id="loja">
+  <div class="cab"><h2>Loja do Madruga</h2><p>Monte o pedido aqui e feche pelo WhatsApp. Retire na sede ou receba pelos Correios ou por motoboy, com frete por conta de quem compra.</p></div>
+  <div class="produtos" id="produtos"></div>
+  <p class="nota">Preços publicados no Instagram do time em setembro de 2026. Tamanhos e estoque são confirmados no WhatsApp.</p>
+</section>
+
+<section class="titulos" id="titulos">
+  <div class="cab"><h2>Desde 2010, subindo de divisão</h2><p>Fundado em 29 de abril de 2010, em Taboão da Serra.</p></div>
+  <ol class="linha">
+    <li><b>2018</b><strong>Campeão</strong><span>2ª Divisão de Taboão da Serra</span></li>
+    <li><b>23/24</b><strong>Campeão</strong><span>Copa Renegados</span></li>
+    <li class="ouro"><b>2024</b><strong>Campeão</strong><span>1ª Divisão de Taboão da Serra, a estrela do escudo</span></li>
+    <li><b>2026</b><strong>Vice-campeão</strong><span>Super Copa Pioneer, na edição de 10 anos</span></li>
+  </ol>
+  <div class="ano">
+    <h3>A temporada de 2026 até outubro</h3>
+    <div class="barra" role="img" aria-label="12 jogos: 6 vitórias, 3 empates e 3 derrotas"><i class="v">6 vitórias</i><i class="e">3 empates</i><i class="d">3 derrotas</i></div>
+    <p><b>12</b> jogos, <b>18</b> gols marcados e <b>58,3%</b> de aproveitamento.</p>
+  </div>
+</section>
+
+<section class="torcida" id="torcida">
+  <div class="foto"><img src="img/torcida.webp" alt="Torcida do Real Madruga na arquibancada, com camisas azuis e bandeirão" loading="lazy" width="1552" height="726"></div>
+  <div class="texto"><h2>Os Gentalhas cantam, o Batuque da Madrugada responde</h2>
+  <p>A torcida organizada e a bateria acompanham o time em todo canto. No Instagram, já são mais de 30 mil seguidores.</p>
+  <a class="botao escuro" href="https://www.instagram.com/realmadrugataboao" rel="noopener">Seguir no Instagram</a></div>
+</section>
+
+<section class="sede" id="sede">
+  <img src="img/sede.webp" alt="Fachada da sede com o escudo do Real Madruga pintado no muro" loading="lazy" width="392" height="332">
+  <div><h2>Cola na sede</h2>
+  <p>É lá que o time se reúne e onde você retira o seu pedido.</p>
+  <p class="falta">[Endereço da sede, a confirmar]</p>
+  <a class="botao" href="https://wa.me/5512981054932" rel="noopener">Chamar no WhatsApp</a><p class="fone">(12) 98105-4932</p></div>
+</section>
+
+<section class="apoio"><h2>Quem joga junto</h2>
+  <ul><li>Jorge Abrão Advogados</li><li>Dinoxx</li><li>LumineCar</li><li>Cazé Tintas II</li><li>Mon Bureau Coworking</li></ul>
+</section>
+</main>
+
+<footer>
+  <div class="legal">
+    <details><summary>Trocas e devoluções</summary><p>Comprou a distância? Você pode desistir em até 7 dias depois de receber o produto, com devolução integral do valor, inclusive o frete (art. 49 do Código de Defesa do Consumidor). Para pedir, chame no WhatsApp da loja.</p></details>
+    <details><summary>Privacidade</summary><p>Este site não pede cadastro e não usa cookies de rastreamento. O carrinho fica salvo só no seu aparelho. Ao fechar o pedido, os itens vão para o WhatsApp, e o que você enviar por lá é usado apenas para atender a sua compra. Dúvidas sobre seus dados: [e-mail de contato].</p></details>
+    <p class="falta">Textos-modelo. Revise com um advogado antes de publicar.</p>
+  </div>
+  <p>Real Madruga Taboão da Serra. [Razão social ou nome do vendedor], [CNPJ ou CPF], [endereço], [e-mail].</p>
+</footer>
+
+<dialog id="carrinho" aria-labelledby="car-titulo">
+  <div class="car-topo"><h2 id="car-titulo">Seu pedido</h2><button class="fecha" id="fecha-carrinho" type="button" aria-label="Fechar carrinho">×</button></div>
+  <ul id="itens"></ul>
+  <fieldset id="entrega"><legend>Como quer receber?</legend>
+    <label><input type="radio" name="entrega" id="e-sede" value="Retirar na sede" checked> Retirar na sede</label>
+    <label><input type="radio" name="entrega" id="e-correios" value="Correios"> Correios</label>
+    <label><input type="radio" name="entrega" id="e-motoboy" value="Motoboy"> Motoboy</label>
+  </fieldset>
+  <p class="total"><span>Total</span><b id="total"></b></p><p class="obs" id="obs"></p>
+  <a class="botao zap" id="fechar-pedido" rel="noopener">Fechar pedido no WhatsApp</a>
+</dialog>
+<p class="aviso" id="aviso" role="status"></p>
+<script type="module" src="js/loja.js"></script>
+<script type="module" src="js/abertura.js"></script>
+</body>
+</html>
